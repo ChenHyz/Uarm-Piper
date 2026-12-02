@@ -1,0 +1,5 @@
+# Official release containing Dataset v3 and Pi05Policy. CPU torch is installed first.
+lerobot==0.4.3
+numpy==2.2.6
+opencv-python-headless==4.11.0.86
+torchcodec==0.5.0

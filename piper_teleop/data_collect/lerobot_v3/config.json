@@ -1,0 +1,25 @@
+{
+  "fps": 30,
+  "width": 640,
+  "height": 480,
+  "cameras": {
+    "camera_0": {
+      "serial_number": "REPLACE_WITH_TOP_CAMERA_SERIAL",
+      "physical_role": "top"
+    },
+    "camera_1": {
+      "serial_number": "REPLACE_WITH_WRIST_CAMERA_SERIAL",
+      "physical_role": "wrist"
+    }
+  },
+  "warmup_s": 4.0,
+  "min_camera_fps": 27.0,
+  "max_camera_age_ms": 80.0,
+  "max_camera_skew_ms": 40.0,
+  "max_state_age_ms": 150.0,
+  "max_action_age_ms": 150.0,
+  "max_duplicate_fraction": 0.1,
+  "sample_delay_ms": 40.0,
+  "writer_queue_size": 60,
+  "image_writer_threads": 8
+}
